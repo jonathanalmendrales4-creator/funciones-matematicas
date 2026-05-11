@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MathRush</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>MathRush</h1>
+    <p>Aprende funciones matemáticas jugando con ejercicios dinámicos.</p>
+  </header>
+
+  <main>
+    <div id="status" style="color: blue; font-weight: bold;">Cargando...</div>
+    <section class="game-panel">
+      <div class="box">
+        <h2>Instrucciones</h2>
+        <p>Resuelve cada ejercicio seleccionando la respuesta correcta. Mira cómo cambia la función paso a paso.</p>
+      </div>
+
+      <div class="box quiz-box">
+        <h2>Ejercicio</h2>
+        <div id="question"></div>
+        <div id="message" class="message">¡Haz clic en una respuesta para empezar!</div>
+        <div id="options"></div>
+      </div>
+
+      <div class="box info-box">
+        <h2>Concepto</h2>
+        <p id="concept">Selecciona una respuesta para ver la explicación.</p>
+      </div>
+
+      <div class="box stats-box">
+        <h2>Progreso</h2>
+        <p>Puntos: <span id="score">0</span></p>
+        <p>Ejercicios: <span id="round">0</span>/<span id="total">15</span></p>
+        <p>Nivel: <span id="level">1</span></p>
+      </div>
+    </section>
+
+    <section class="plot-panel">
+      <h2>Gráfica interactiva</h2>
+      <canvas id="plot" width="600" height="300"></canvas>
+      <p>Observa cómo cambia la gráfica cuando eliges la función correcta.</p>
+    </section>
+  </main>
+
+  <footer>
+    <button id="restart">Reiniciar juego</button>
+    <button id="music-toggle">Activar música</button>
+  </footer>
+
+  <audio id="background-music" loop preload="auto" src="audio/musica-fondo.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
